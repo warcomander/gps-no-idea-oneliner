@@ -16,9 +16,13 @@ from pathlib import Path
 LINE = "New plan: I am following you now. You clearly know something I do not."
 
 # Same bytes on every run: the output is fully deterministic.
+# The line is one line by construction: guard it, so a future edit that
+# accidentally wraps it fails loudly instead of shipping two lines.
 
 
 def main():
+    if "\n" in LINE or "\r" in LINE:
+        raise SystemExit("entry line must be a single line")
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
     if not out.parent.is_dir():
