@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """New Plan: I Am Following You Now — entry program.
 
-Writes one line (71 characters) to /output/entry.txt: the thing a GPS
+Writes one line (70 characters) to /output/entry.txt: the thing a GPS
 unit says out loud to a driver who is completely lost, at the moment it
 quietly hands the job over. Three beats in the device's own chirpy
 announcement voice: a cheerful new plan, the surrender of the lead, and
